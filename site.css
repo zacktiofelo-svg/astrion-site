@@ -21,7 +21,7 @@ img{display:block;max-width:100%;height:auto}
 .narrow{max-width:780px}
 .c{text-align:center}
 .muted{color:var(--mute)}
-.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#ece3da}
+.serif{color:#8a8782}
 .grad{background:linear-gradient(100deg,#ffd0ad 0%,#ff9a5a 35%,#ff6a2b 65%,#ffb27a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-200% 0}}
 .eyebrow{display:block;text-align:center;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--or2);margin-bottom:18px}

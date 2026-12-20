@@ -55,7 +55,8 @@
     G.to('.herovis', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     G.to('.o1', { rotate: 360, duration: 60, repeat: -1, ease: 'none' });
     // product tour: tilt up as it enters
-    G.from('#film .browser', { rotateX: 24, y: 80, scale: .92, opacity: .4, ease: 'none', scrollTrigger: { trigger: '#film .browser', start: 'top 95%', end: 'top 35%', scrub: true } });
+    // product tour: rises and straightens as it scrolls in (never hidden: explicit start and end values)
+    G.fromTo('#tourwin', { y: 70, scale: .94, rotateX: 14, transformPerspective: 1400 }, { y: 0, scale: 1, rotateX: 0, transformPerspective: 1400, ease: 'none', scrollTrigger: { trigger: '#tourwin', start: 'top 95%', end: 'top 45%', scrub: true } });
     // night timeline line
     G.to('#nightfill', { height: '100%', ease: 'none', scrollTrigger: { trigger: '.night', start: 'top 70%', end: 'bottom 60%', scrub: true } });
   } else document.querySelectorAll('.rv').forEach(e => e.classList.add('in'));
@@ -128,7 +129,7 @@
   const SHOTS = { dash: ['assets/dash.webp', 'dashboard', 'The Astrion dashboard'], profit: ['assets/profit.webp', 'dashboard#profit', 'The Profit page'], bulk: ['assets/bulk.webp', 'bulk', 'The Bulk lister with Echo'], course: ['assets/course.webp', 'guide', 'The Step by Step course'] };
   $$('.tabs button').forEach(b => b.addEventListener('click', () => {
     $$('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b)); const [src, u, alt] = SHOTS[b.dataset.shot];
-    shot.style.opacity = 0; setTimeout(() => { shot.src = src; shot.alt = alt; urlp.textContent = u; shot.onload = () => { shot.style.opacity = 1; }; }, 200);
+    shot.style.opacity = 0; setTimeout(() => { const done = () => { shot.style.opacity = 1; }; shot.onload = done; shot.onerror = done; shot.src = src; shot.alt = alt; urlp.textContent = u; setTimeout(done, 1200); }, 200);
   }));
   let auto = setInterval(() => { const bs = $$('.tabs button'), i = bs.findIndex(b => b.getAttribute('aria-selected') === 'true'); bs[(i + 1) % bs.length].click(); }, 5000);
   $('.tabs').addEventListener('pointerdown', () => clearInterval(auto));
