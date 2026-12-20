@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astrion patch notes · 5.63 to 5.64.1</title>
+<meta name="description" content="Everything that changed in Astrion from 5.63 to 5.64.1.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="assets/logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.pn{padding:150px 0 40px;text-align:center}
+.pn h1{font-size:clamp(40px,6vw,72px)}
+.rel{max-width:860px;margin:0 auto 22px;padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-align:left}
+.rel header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.rel header b{font-size:30px;letter-spacing:-.03em;color:var(--or2)}
+.rel header h2{font-size:20px;margin:0;font-weight:700;letter-spacing:-.01em}
+.rel header small{margin-left:auto;color:var(--mute);font-size:13.5px}
+.rel ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.rel li{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:start}
+.rel li p{margin:0;color:#cfccc7;font-size:15px;line-height:1.55}
+.tag{justify-self:start;margin-top:2px;padding:4px 10px;border-radius:999px;font:700 11px/1 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.08);color:#cfccc7}
+.tag.new{background:rgba(255,122,61,.18);color:#ffb38a}.tag.fixed{background:rgba(74,222,128,.16);color:#86efac}.tag.changed{background:rgba(96,165,250,.16);color:#93c5fd}
+@media(max-width:600px){.rel{padding:22px}.rel li{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<div class="noise" aria-hidden="true"></div>
+<nav id="nav" class="scrolled">
+  <div class="wrap navin">
+    <a class="brand" href="index.html" aria-label="Astrion home"><img src="assets/logo-128.png" alt="" width="28" height="28"><span>Astrion<em>.io</em></span></a>
+    <div class="links"><a href="index.html#whatsnew">What's new</a><a href="index.html#pricing">Pricing</a><a href="download.html">Download</a></div>
+    <div class="navr"><a class="btn ghost sm" href="https://discord.gg/c8Cx8GDPS5" target="_blank" rel="noopener">Discord</a></div>
+  </div>
+</nav>
+<header class="pn">
+  <div class="wrap">
+    <div class="eyebrow">Patch notes</div>
+    <h1>Everything since 5.63</h1>
+    <p class="lead c">21 changes across 2 releases, newest first.</p>
+  </div>
+</header>
+<section style="padding-top:20px">
+  <div class="wrap">
+    <article class="rel">
+      <header><b>5.64.1</b><h2>Snipe queue and a smarter never-list</h2><small>Dec 20, 2026</small></header>
+      <ul>
+      <li><span class="tag fixed">Fixed</span><p>Never-list brands blocked far too much. "3 in 1 Charger for Apple iPhone" is not an Apple product, it only says what it fits. One rule now decides everywhere (Autosniper, Snipe this store, both listers, scanner, tracker, the badges on eBay): a brand only blocks when the item IS that brand (Amazon names it as the brand, the title sells it as genuine or original, or the title starts with the brand and reads like the product itself). Accessories and "for / fits / compatible with" items go through. The Autosniper used to drop every item that mentioned a never-list brand at all. Every skip now says why, and Blacklist has a tester: type a title (or "title | brand") to see the verdict and the reason.</p></li>
+      <li><span class="tag new">New</span><p>The snipe queue. The panel shows how many snipes are listed today, being listed, waiting and failed. Press the list button to see every snipe, why one failed, take one out, pause the listing or clear what is waiting. The queue keeps listing after the sniping is paused or done. Store snipes left in the Bulk lister by an earlier build move into it.</p></li>
+      <li><span class="tag improved">Improved</span><p>Dead listings no longer hold a slot: a listing with no sign of life (Chrome or Astrion restarted in the middle) is cleared after 3 minutes.</p></li>
+      </ul>
+    </article>
+    <article class="rel">
+      <header><b>5.64.0</b><h2>Echo, auto link fixes and a lighter helper</h2><small>Dec 19, 2026</small></header>
+      <ul>
+      <li><span class="tag new">New</span><p>Echo my sales (Bulk lister). Each of your recent sales in this store becomes 5 similar Amazon items in the queue. Items that sold more than once get more, losses, returns and cancels are skipped, and each sale echoes once. Choose how many days back (7 by default). Family tree shows which sales' echoes sell.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>With "Place order automatically" on, a pasted auto link sometimes stopped and asked you to press Place your order. The check that the link was made on your computer no longer gets used up, and lasts the link's full 7 days. If Astrion ever stops for you, the notice says why.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>When Buy Now opens Amazon's quick-checkout panel instead of a new page, Astrion now goes through the cart instead of sitting still.</p></li>
+      <li><span class="tag new">New</span><p>If Amazon stays on checkout after Place your order (a duplicate-order warning or a card problem), Astrion tells you instead of waiting silently.</p></li>
+      <li><span class="tag improved">Improved</span><p>Delivery: Astrion takes a free no-rush option when Amazon offers one, as long as it still arrives by eBay's deliver-by date.</p></li>
+      <li><span class="tag improved">Improved</span><p>The eBay order page checks for the Amazon result every 2.5 seconds instead of every 0.7, so the PC isn't slowed down while Amazon checks out.</p></li>
+      <li><span class="tag improved">Improved</span><p>Windows helper: old order notes are cleared out, and two orders can no longer write over each other.</p></li>
+      <li><span class="tag changed">Changed</span><p>The Autosniper no longer collects ASINs by itself (use Echo instead), and the price watch only runs when you start it (no more 11:59 PM run).</p></li>
+      <li><span class="tag new">New</span><p>Email scan button in the Astrion menu. It catches every eBay email: a sale plays the sale sound and pings your phone; buyer messages, returns, cases, cancellations, offers, feedback and account emails go to Needs you on the Dashboard (Open / Done), and the serious ones ping your phone. A small pinned Gmail tab catches emails you already read.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>The sale sound could stay silent on the first sale after Chrome started, and could play twice when a Gmail tab was open.</p></li>
+      <li><span class="tag new">New</span><p>New course step: "Your power tools: Echo, Email scan and your sales", right after Three ways to find products.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>Orders going to a PO box are now placed like any other order. Astrion only stops if Amazon itself says the item can't ship to that address.</p></li>
+      <li><span class="tag new">New</span><p>Background music. Tap the ♪ in the Astrion menu to play or stop it. It keeps playing with the menu closed.</p></li>
+      <li><span class="tag new">New</span><p>Snipe this store. Open a seller's sold items on eBay and press Snipe this store (bottom right). Astrion goes through everything they sold in the last 30 days, finds the same item on Amazon (same photo, matching title, or matching gallery photos when the seller put a frame on the main photo) and puts it in the snipe queue at a price just under theirs, ending in 7. Astrion lists from the snipe queue with its own lister, never more than 6 at once, and the sniper never waits for it. Stops at 100 snipes or when you press Stop, and shows why items were skipped. It checks 5 items at a time in background tabs (the ⚙ next to the button changes that, and how many snipes per store), and pressing the button on another seller adds that store to a queue. Next store moves on to the next one in the queue straight away. In the ⚙: only items sold in the last 7, 14 or 30 days, and sold at least 1, 2, 3 or 5 times in that time (best sellers go first).</p></li>
+      <li><span class="tag improved">Improved</span><p>Fewer tabs: never more than 6 listings in progress at once (change it under the gear next to Snipe this store). Tabs left behind by a listing are closed.</p></li>
+      <li><span class="tag improved">Improved</span><p>Snipe this store has a new look and follows you around eBay: an animated panel at the bottom right shows the store being sniped, how many are sniped and why items were skipped. New: Pause sniping stops checking new items while the snipe queue keeps listing, and Resume carries on where it stopped, with the queue kept. Stop and clear the queue is under the gear. The small – makes it a pill.</p></li>
+      <li><span class="tag improved">Improved</span><p>The "Fast" pill is gone from eBay pages. Fast or Normal for the sold tracker is still in the Astrion dropdown.</p></li>
+      <li><span class="tag unchanged">Unchanged</span><p>Orders over your cost limit or under your minimum profit still wait for you.</p></li>
+      </ul>
+    </article>
+    <div class="next" style="display:flex;justify-content:center;gap:12px;margin-top:34px"><a class="btn" href="download.html">Download 5.64.1 <span class="arr">↓</span></a><a class="btn ghost" href="index.html">Back to the site</a></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><img src="assets/logo-128.png" alt="" width="22" height="22"><span>Astrion<em>.io</em></span></div>
+    <p>Astrion is an independent tool and isn't made by, endorsed by or affiliated with eBay, Amazon or Google. You're responsible for following each marketplace's rules. Results vary and aren't guaranteed.</p>
+    <p class="muted">© 2026 Astrion</p>
+  </div>
+</footer>
+</body>
+</html>
