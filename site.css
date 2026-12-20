@@ -94,14 +94,6 @@ nav.scrolled{background:rgba(11,11,13,.72);backdrop-filter:blur(18px) saturate(1
 .scrollcue span{position:absolute;left:50%;top:8px;width:3px;height:8px;border-radius:2px;background:var(--or2);transform:translateX(-50%);animation:cue 1.8s infinite}
 @keyframes cue{60%{transform:translate(-50%,10px);opacity:0}100%{opacity:0}}
 
-/* marquee */
-.marq{padding:26px 0;border-block:1px solid var(--line);overflow:hidden;background:rgba(255,255,255,.012)}
-.track{display:flex;width:max-content;animation:marq 40s linear infinite}
-.marq:hover .track{animation-play-state:paused}
-.row{display:flex;align-items:center;gap:28px;padding-right:28px;font-size:clamp(18px,2.2vw,26px);font-weight:600;letter-spacing:-.02em;white-space:nowrap;color:#d9d3cc}
-.row i{font-style:normal;color:var(--or);font-size:.7em}
-@keyframes marq{to{transform:translateX(-50%)}}
-
 /* time calc */
 .calc{max-width:820px;margin:56px auto 0;padding:1px;border-radius:28px;background:linear-gradient(140deg,rgba(255,140,80,.5),rgba(255,255,255,.06) 40%,rgba(255,255,255,.04) 70%,rgba(255,140,80,.3))}
 .calcin{border-radius:27px;background:#121214;padding:36px}
