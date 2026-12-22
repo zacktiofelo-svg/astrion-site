@@ -26,7 +26,7 @@
 .copy:hover{background:rgba(255,255,255,.12)}.copy.ok{background:rgba(74,222,128,.18);border-color:rgba(74,222,128,.4);color:#86efac}
 .req{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;color:var(--mute);font-size:13.5px}
 .vid{max-width:960px;margin:0 auto;border-radius:24px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 60px 140px -40px rgba(0,0,0,.9),0 0 120px -40px rgba(255,110,50,.45)}
-.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:16/10;background:#000}
 .steps{counter-reset:s;display:grid;gap:16px;max-width:960px;margin:56px auto 0}
 .step{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);transition:border-color .3s}
 .step:hover{border-color:rgba(255,150,100,.3)}
@@ -86,9 +86,9 @@
     <h1>You're in<span id="hi"></span>.<br><span class="grad">Let's get you live.</span></h1>
     <p class="lead c">Download Astrion, add it to Chrome, and you're running in about five minutes. The video below shows every click.</p>
     <div class="dlcard"><div class="dlin">
-      <div class="file"><img src="assets/logo-128.png" alt="" width="64" height="64"><div><b>Astrion 5.64.2</b><small>Chrome extension · .zip · 35 MB</small></div></div>
-      <a class="btn lg block glowbtn" id="dlbtn" href="downloads/Astrion-5.64.2.zip" download>Download Astrion <span class="arr">↓</span></a>
-      <a href="patch-notes.html" style="color:var(--mute);font-size:13.5px;text-decoration:underline">What changed in 5.64.2</a>
+      <div class="file"><img src="assets/logo-128.png" alt="" width="64" height="64"><div><b>Astrion 5.65.0</b><small>Chrome extension · .zip · 68 MB</small></div></div>
+      <a class="btn lg block glowbtn" id="dlbtn" href="downloads/Astrion-5.65.0.zip" download>Download Astrion <span class="arr">↓</span></a>
+      <a href="patch-notes.html" style="color:var(--mute);font-size:13.5px;text-decoration:underline">What changed in 5.65.0</a>
       <div class="key"><div><small>Your early access key (you'll paste it in step 5)</small><code id="key">ASTRION-TEST-2026</code></div><button class="copy" data-copy="ASTRION-TEST-2026">Copy</button></div>
       <div class="req"><span>✓ Google Chrome</span><span>✓ Windows 10 or 11</span><span>✓ An eBay seller account</span></div>
     </div></div>
@@ -98,7 +98,7 @@
 <section id="video" style="padding:40px 0 100px">
   <div class="wrap">
     <div class="vid"><video controls preload="metadata" poster="assets/install-poster.jpg" src="assets/install.mp4"></video></div>
-    <p class="cap">Install Astrion · 90 seconds, with voice-over</p>
+    <p class="cap">Install Astrion · about 90 seconds, with voice-over</p>
   </div>
 </section>
 
@@ -112,7 +112,7 @@
         <div><span class="n">1</span><h3>Download and unzip</h3>
           <p>Press <b>Download Astrion</b> above. Then find the file in your Downloads, <b>right-click it</b> and choose <b>Extract All</b>.</p>
           <p>Move the <b>Astrion</b> folder somewhere it can stay, like Documents. <b>Don't delete it later:</b> Chrome runs Astrion from this folder.</p></div>
-        <div class="ill"><div class="folder"><div><i>🗜️</i> Astrion-5.64.2.zip</div><div class="sel"><i>📁</i> <b>Astrion</b> &nbsp;← keep this folder</div><div><i>📄</i> README.txt</div></div></div>
+        <div class="ill"><div class="folder"><div><i>🗜️</i> Astrion-5.65.0.zip</div><div class="sel"><i>📁</i> <b>Astrion</b> &nbsp;← keep this folder</div><div><i>📄</i> README.txt</div></div></div>
       </div>
 
       <div class="step">
@@ -133,14 +133,14 @@
         <div><span class="n">4</span><h3>Press Load unpacked</h3>
           <p>Press <b>Load unpacked</b> (top left), pick the <b>Astrion</b> folder from step 1 and press <b>Select Folder</b>.</p>
           <p>Pick the folder that has a file called <span class="inl">manifest.json</span> right inside it. If Chrome says "Manifest file is missing", you picked the folder one level too high.</p></div>
-        <div class="ill"><div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="addr">chrome://extensions</span></div><div class="body"><div class="devbar"><span class="hot">Load unpacked</span><span>Pack extension</span><span>Update</span></div><div class="extcard"><img src="assets/logo-128.png" width="36" height="36" alt=""><div><b>Astrion.io</b><small>5.64.2 · On</small></div><span class="tog on" style="margin-left:auto"></span></div></div></div>
+        <div class="ill"><div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="addr">chrome://extensions</span></div><div class="body"><div class="devbar"><span class="hot">Load unpacked</span><span>Pack extension</span><span>Update</span></div><div class="extcard"><img src="assets/logo-128.png" width="36" height="36" alt=""><div><b>Astrion.io</b><small>5.65.0 · On</small></div><span class="tog on" style="margin-left:auto"></span></div></div></div>
       </div>
 
       <div class="step">
         <div><span class="n">5</span><h3>Pin it and paste your key</h3>
           <p>Click the <b>puzzle piece</b> in Chrome's toolbar and press the <b>pin</b> next to Astrion so it's always there.</p>
-          <p>Click the Astrion icon, paste your key <span class="inl">ASTRION-TEST-2026</span> and press <b>Unlock Astrion</b>. Then choose <b>My eBay store</b>.</p></div>
-        <div class="ill"><div class="pin"><span class="ic">🧩</span><span class="ic hot"><img src="assets/logo-128.png" width="18" height="18" alt=""></span></div><div class="body" style="display:grid;gap:8px"><b>Who is this Chrome profile for?</b><div style="padding:10px;border-radius:10px;background:#f06424;color:#fff;font-weight:600;text-align:center">My eBay store (runs the bot)</div><div style="padding:10px;border-radius:10px;background:#f1f1f1;text-align:center">An Amazon buyer account</div></div></div>
+          <p>A new page opens by itself. Paste your key <span class="inl">ASTRION-TEST-2026</span>, press <b>Unlock Astrion</b> and answer the setup questions. If the page isn't open, click the Astrion icon.</p></div>
+        <div class="ill"><div class="pin"><span class="ic">🧩</span><span class="ic hot"><img src="assets/logo-128.png" width="18" height="18" alt=""></span></div><div class="body" style="display:grid;gap:8px;text-align:center"><b>Enter your Astrion key</b><div style="padding:10px;border-radius:10px;background:#f1f1f1;font-family:monospace;font-weight:600">ASTRION-TEST-2026</div><div style="padding:10px;border-radius:10px;background:#f06424;color:#fff;font-weight:600">Unlock Astrion</div></div></div>
       </div>
 
       <div class="step">
@@ -163,8 +163,8 @@
       <div class="ask"><b>"Disable developer mode extensions"</b><p>Chrome sometimes shows this bubble when it starts. Click the <b>X</b> to close it. Don't press Disable, or Astrion switches off.</p></div>
       <div class="ask"><b>An "Errors" button on the card</b><p>That's Chrome's log for developers. It's safe to ignore. If something actually isn't working, send it to us on Discord.</p></div>
       <div class="ask"><b>Sign-ins and CAPTCHAs</b><p>Astrion never types passwords or solves CAPTCHAs. If eBay or Amazon ask, do it yourself and Astrion carries on.</p></div>
-      <div class="ask"><b>Updating</b><p>Download the new zip, replace the Astrion folder with the new one, and press the round <b>reload</b> arrow on Astrion's card.</p></div>
-      <div class="ask"><b>Buyer profiles</b><p>Load Astrion the same way in each Amazon buyer Chrome profile and choose <b>An Amazon buyer account</b>. The key is picked up by itself.</p></div>
+      <div class="ask"><b>Updating</b><p>Download the new zip, put the new Astrion folder where the old one was, and press the round <b>reload</b> arrow on Astrion's card. Don't press Remove, or your saved orders and settings are gone.</p></div>
+      <div class="ask"><b>Buyer profiles</b><p>Load Astrion the same way in each Amazon buyer Chrome profile and click the Astrion icon and pick <b>This profile only buys on Amazon</b>. The key is picked up by itself.</p></div>
     </div>
     <h2 style="margin-top:120px">You're set. <span class="serif">Now what?</span></h2>
     <p class="lead c">Open the Dashboard and start the <b>Step by Step</b> course. It takes you from zero to your first listings, one small step at a time.</p>
