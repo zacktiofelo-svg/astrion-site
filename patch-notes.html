@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astrion patch notes · 5.63 to 5.66.0</title>
-<meta name="description" content="Everything that changed in Astrion from 5.63 to 5.66.0.">
+<title>Astrion patch notes · 5.63 to 5.66.4</title>
+<meta name="description" content="Everything that changed in Astrion from 5.63 to 5.66.4.">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="icon" href="assets/logo-128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,11 +39,21 @@
   <div class="wrap">
     <div class="eyebrow">Patch notes</div>
     <h1>Everything since 5.63</h1>
-    <p class="lead c">48 changes across 5 releases, newest first.</p>
+    <p class="lead c">53 changes across 6 releases, newest first.</p>
   </div>
 </header>
 <section style="padding-top:20px">
   <div class="wrap">
+    <article class="rel">
+      <header><b>5.66.4</b><h2>No more skipping everything</h2><small>Dec 22, 2026</small></header>
+      <ul>
+      <li><span class="tag fixed">Fixed</span><p>Snipe this store and the Autosniper could skip every item. Astrion closed some of its own tabs while it was working, and the items in those tabs were lost.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>Amazon gives some browsers photo addresses in another form. Astrion could not read those photos and said "no match". It reads both forms now.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>When eBay did not show how often an item sold, Astrion took that as "sold too little". Now it tries again, and if eBay keeps showing nothing, it pauses and tells you what to check.</p></li>
+      <li><span class="tag fixed">Fixed</span><p>After an update, the Snipe panel and the Sold tracker switch could stay frozen on eBay pages that were already open.</p></li>
+      <li><span class="tag improved">Improved</span><p>Clearer numbers: each item counts once, split into snipes, substitutes and other. The Snipe panel shows every reason an item was left out.</p></li>
+      </ul>
+    </article>
     <article class="rel">
       <header><b>5.66.0</b><h2>The new Autosniper</h2><small>Dec 22, 2026</small></header>
       <ul>
@@ -117,7 +127,7 @@
       <li><span class="tag unchanged">Unchanged</span><p>Orders over your cost limit or under your minimum profit still wait for you.</p></li>
       </ul>
     </article>
-    <div class="next" style="display:flex;justify-content:center;gap:12px;margin-top:34px"><a class="btn" href="download.html">Download 5.66.0 <span class="arr">↓</span></a><a class="btn ghost" href="index.html">Back to the site</a></div>
+    <div class="next" style="display:flex;justify-content:center;gap:12px;margin-top:34px"><a class="btn" href="download.html">Download 5.66.4 <span class="arr">↓</span></a><a class="btn ghost" href="index.html">Back to the site</a></div>
   </div>
 </section>
 <footer>
